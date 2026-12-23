@@ -796,7 +796,7 @@ function initMap() {
         DG.marker([51.141330, 71.492404]).addTo(map)
             .bindPopup(`
                 <b>Zami Home Factory</b><br>
-                🫶🏻 Традиции и стиль в каждом изделии<br>
+                <i class="fas fa-heart" style="color: var(--gold-primary);" aria-hidden="true"></i> Традиции и стиль в каждом изделии<br>
                 🍃 100% эко-материалы<br><br>
                 <b>Адрес:</b> г. Астана, ул. Борили, 42<br>
                 <b>Телефон:</b> +7 (777) 123-45-67<br>
