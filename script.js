@@ -177,7 +177,7 @@ const products = [
         category: "Полотенца",
         description: 'Премиальное качество класса люкс. Ткань полностью гипоаллергенна, приятная и мягкая к телу, отлично пропускает воздух и моментально впитывает влагу. Быстро высыхает. Не линяет.',
         kaspi: 'https://l.kaspi.kz/shop/BaEnay2f1NSKX1r?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
-        size: "90×155см",
+        size: "90×160см",
         color: "белый с коричневой каймой, сиреневое, синее, чёрное, серое",
         icon: "fas fa-bath",
         image: "images/polotence-12-1.webp",
@@ -217,7 +217,7 @@ const products = [
         category: "Полотенца",
         description: '100% хлопок, белый с коричневой каймой.',
         kaspi: 'https://l.kaspi.kz/shop/E6b4kWwv32tm5Qt?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
-        size: "30×30 см",
+        size: "32×32см",
         color: "белый с коричневой каймой",
         icon: "fas fa-bath",
         image: "images/polotence-14-1.webp"
@@ -229,7 +229,7 @@ const products = [
         category: "Полотенца",
         description: 'Премиальный комплект полотенец класса люкс, изготовленный из 100% натурального хлопка. Ткань мягкая и приятная к телу, хорошо пропускает воздух и быстро впитывает влагу.',
         kaspi: 'https://l.kaspi.kz/shop/4BEfGiGkKnpLQMY?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
-        size: "90×155, 45×85, 30×30см",
+        size: "90×160, 45×85, 30×30см",
         color: "белый с коричневой каймой",
         icon: "fas fa-bath",
         image: "images/polotence-15-1.webp",
@@ -247,7 +247,7 @@ const products = [
         category: "Полотенца",
         description: 'Премиальное качество класса люкс. Ткань полностью гипоаллергенна, приятная и мягкая к телу, отлично пропускает воздух и моментально впитывает влагу. Быстро высыхает. Не линяет.',
         kaspi: 'https://l.kaspi.kz/shop/2FWet5TGh1RZyVy?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
-        size: "76×54, 80×53см",
+        size: "52×76, 52×80см",
         color: "белый, серый",
         icon: "fas fa-bath",
         image: "images/polotence-16-1.webp",
@@ -282,7 +282,7 @@ const products = [
         category: "Халаты",
         description: 'Удобно фиксируется на голове с помощью пуговицы.',
         kaspi: 'https://l.kaspi.kz/shop/Fyn2hWRT3N3BVw6?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795775025',
-        size: "L, XL",
+        size: "30×65, 33×76см",
         color: "белый, персиковая, голубая, серая",
         icon: "fas fa-tshirt",
         images: [
@@ -298,7 +298,7 @@ const products = [
         description: 'Махровый детский халат с пандой на капюшоне. Премиальное качество класса люкс.',
         kaspi: 'https://l.kaspi.kz/shop/F6P1b4CCcTGdbF9?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795775025',
         size: "S, M",
-        color: "белый, персиковая, голубая, серая",
+        color: "белый",
         icon: "fas fa-tshirt",
         image: "images/halat-19-1.webp",
         images: [
@@ -363,16 +363,14 @@ const products = [
         name: "Одеяло из холлофайбера",
         price: 18500,
         category: "Одеяла",
-        description: 'Одеяло из холлофайбера. Премиальное качество класса люкс, полностью гипоаллергенный наполнитель.',
+        description: 'Чехол: 100% хлопок. Наполнение: холлофайбер.',
         kaspi: 'https://l.kaspi.kz/shop/GJKocxMUnUDbX7i?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
-        size: "50х200, 180х200, 210х200см",
+        size: "150×200см",
         color: "белый",
         icon: "fas fa-blanket",
-        image: "images/odeyalo-21-1.webp",
+        image: "images/odeyalo-21-2.webp",
         images: [
-            "images/odeyalo-21-1.webp",
-            "images/odeyalo-21-2.webp",
-            "images/odeyalo-21-3.webp"
+            "images/odeyalo-21-2.webp"
         ]
     },
     {
@@ -412,33 +410,18 @@ const products = [
     },
     {
         id: 24,
-        name: "Одеяло облегчённое, кремовое",
-        price: 19200,
-        category: "Одеяла",
-        description: 'Ткань из 100% хлопка. Наполнение: 80% хлопок / 20% холлофайбер.',
-        kaspi: '',
-        size: "150×200, 180×220, 220×230см",
-        color: "Кремовое",
+        name: "Комплект постельного белья с золотой вышивкой, 2-спальный",
+        price: 55900,
+        category: "Комплекты",
+        description: '100% хлопок. В комплекте: пододеяльник на пуговицах, простыня на резинке, 2 наволочки. Одеяло не входит.',
+        kaspi: 'https://kaspi.kz/shop/p/komplekt-2-spal-nyi-zami-home-grey-gold-embroidery-navolochki-48x74-sm-hlopok-168563713/?m=30310525',
+        size: "пододеяльник 160×210, простыня 150×200, наволочки 48×74см",
+        color: "серый",
         icon: "fas fa-blanket",
         image: "images/odeyalo-24-1.webp",
         images: [
             "images/odeyalo-24-1.webp",
             "images/odeyalo-24-2.webp"
-        ]
-    },
-    {
-        id: 25,
-        name: "Покрывало-одеяло стёганое",
-        price: 19200,
-        category: "Покрывала",
-        description: 'Муслиновое покрывало-одеяло из 100% сжатого хлопка. Наполнение шелкопряд.',
-        kaspi: '',
-        size: "150×200, 180×220, 220×230см",
-        color: "Кремовое",
-        icon: "fas fa-blanket",
-        image: "images/pokryvalo-25-1.webp",
-        images: [
-            "images/pokryvalo-25-1.webp"
         ]
     },
     {
@@ -486,7 +469,7 @@ const products = [
         category: "Простыни",
         description: 'Простыня из распушённого хлопка, цвет мяты. Премиальное качество класса люкс, полностью гипоаллергенна.',
         kaspi: 'https://kaspi.kz/shop/p/prostynja-zami-home-komplekt-konstruktor-iz-raspushennogo-hlopka-kz0462026bzb-160x265-hlopok-163375234/?m=30310525',
-        size: "160×265, 170х265, 230х280, 240х280см",
+        size: "160×265, 170×265, 240×280см",
         color: "Мята",
         icon: "fas fa-blanket",
         image: "images/prostynya-28-1.webp",
@@ -551,7 +534,7 @@ const products = [
         category: "Наматрасники",
         description: 'Сочетание роскоши и практичности: белоснежный верх из 100% хлопка — мягкий и дышащий. Наполнение из элитного шелкопрядного волокна класса А.',
         kaspi: 'https://l.kaspi.kz/shop/8AoTkiaMmgUxK7Z?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
-        size: "80×205; 90×205; 150×20; 160×205; 180×205; 200×205; 220×210 cм",
+        size: "80×205, 90×205, 150×205, 160×205, 180×205, 200×205, 220×210см",
         color: "Белый",
         icon: "fas fa-blanket",
         image: "images/namatrasnik-31-1.webp",
@@ -574,7 +557,7 @@ const products = [
         category: "Пододеяльник",
         description: 'Двуспальный пододеяльник из 100% хлопка, цвет белый.',
         kaspi: 'https://l.kaspi.kz/shop/CtrrhyUaUCG9H1o?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795781199',
-        size: "150x220, 150x205, 160x220, 150x220, 200x220, 250x235, 200x225см",
+        size: "150×205, 150×220, 160×220, 200×220, 220×225, 235×250см",
         color: "Белый",
         icon: "fas fa-bed",
         image: "images/pododeyalnik-32-1.webp",
