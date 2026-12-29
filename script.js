@@ -18,7 +18,7 @@ const products = [
         price: 14900,
         category: "Подушки",
         description: 'Подушка — шелкопряд, 1300 г. Премиальное качество класса люкс. Обладает естественной гипоаллергенностью.',
-        kaspi: 'https://kaspi.kz/shop/p/podushka-zami-home-mozhno-k-podushke-dobrat-navolochku-shelk-shelkoprjada-50x70-sm-187046788/?m=30310525&ms=true',
+        kaspi: 'https://kaspi.kz/shop/p/podushka-zami-home-827253601-shelk-shelkoprjada-50x70-sm-162414639/?m=30310525',
         size: "50x70x10см",
         color: "белый",
         icon: "fas fa-pillow",
@@ -27,11 +27,11 @@ const products = [
     {
         id: 3,
         name: "Подушка — ортопедическая Memory",
-        price: 16500,
+        price: 18900,
         category: "Подушки",
         description: 'Премиальное качество класса люкс. Материалы гипоаллергенны, препятствуют скоплению пыли. Соответствует строгому международному стандарту безопасности текстиля GB18401-2010 Class A.',
         kaspi: 'https://l.kaspi.kz/shop/9VEiS6diZRuWPeg?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
-        size: "50x70х10см",
+        size: "70×42см",
         color: "белый",
         icon: "fas fa-pillow",
         image: "images/podushka-3-1.webp",
@@ -62,7 +62,7 @@ const products = [
         price: 13500,
         category: "Подушки",
         description: 'Подушка — с гречневой шелухой и лавандой. Премиальное качество класса люкс. Натуральные гипоаллергенные компоненты для здорового сна.',
-        kaspi: '',
+        kaspi: 'https://kaspi.kz/shop/p/podushka-zami-home-znb-1234-grechnevaja-sheluha-travy-50x70-sm-155597748/?m=30310525',
         size: "50x70х15см",
         color: "фиолетовый и белый",
         icon: "fas fa-pillow",
@@ -75,11 +75,11 @@ const products = [
     {
         id: 6,
         name: "Подушка — с гречневой шелухой",
-        price: 12500,
+        price: 6900,
         category: "Подушки",
         description: 'Подушка — с гречневой шелухой. Премиальное качество класса люкс. Натуральные гипоаллергенные компоненты для здорового сна.',
         kaspi: 'https://l.kaspi.kz/shop/AU8JhE1N9uppt8N?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
-        size: "50x70см",
+        size: "25×48см",
         color: "белый",
         icon: "fas fa-pillow",
         image: "images/podushka-6-1.webp",
@@ -92,7 +92,7 @@ const products = [
     {
         id: 7,
         name: "Подушка — ортопедическая из вискозы",
-        price: 11500,
+        price: 11900,
         category: "Подушки",
         description: 'Подушка — ортопедическая из вискозы. Премиальное качество класса люкс, полностью гипоаллергенный эко-состав.',
         kaspi: 'https://l.kaspi.kz/shop/zBzNMe4upQzUYme?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
@@ -108,7 +108,7 @@ const products = [
     {
         id: 8,
         name: "Подушка — зонтик",
-        price: 11500,
+        price: 16900,
         category: "Подушки",
         description: 'Подушка — уникальная стёжка «Зонтик» с объёмными геометрическими складками.',
         kaspi: 'https://l.kaspi.kz/shop/ErfLEh4b4n4wiCR?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
@@ -123,7 +123,7 @@ const products = [
     {
         id: 9,
         name: "Подушка — Пингвин",
-        price: 13500,
+        price: 11700,
         category: "Подушки",
         description: 'Комфортная анатомическая подушка с чехлом из вискозы. Мягкая и приятная на ощупь ткань обеспечивает комфорт во время сна.',
         kaspi: 'https://l.kaspi.kz/shop/6QmFiHCPtchY3io?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
@@ -153,13 +153,14 @@ const products = [
     },
     {
         id: 11,
-        name: "Наволочка, 350 нитей",
-        price: 1,
+        name: "Наволочки, распушённый хлопок, 350 нитей, 2 шт",
+        price: 7200,
+        priceFrom: true,
         category: "Подушки",
         description: 'Стильные и практичные наволочки, которые подарят комфорт и уют вашей спальне. Изготовлены из приятного на ощупь материала, обеспечивают комфорт во время сна и защищают подушки от загрязнений. Легко сочетаются с постельным бельём и помогают создать аккуратный и красивый интерьер.',
-        kaspi: '',
-        size: "50×70см",
-        color: "фиолетовый и серый",
+        kaspi: 'https://kaspi.kz/shop/p/navolochka-zami-home-raspushennyi-hlopok-kz9862026bzbn-55x75-mjatnyi-163413099/?m=30310525',
+        size: "55×75, 75×75см",
+        color: "мята",
         icon: "fas fa-pillow",
         image: "images/podushka-11-1.webp",
         images: [
@@ -312,7 +313,7 @@ const products = [
         price: 9000,
         category: "Коврики",
         description: 'Коврик для ванной белый, махровый',
-        kaspi: 'https://l.kaspi.kz/shop/GgwKdQ7EmWG7HkU?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795775025',
+        kaspi: 'https://kaspi.kz/shop/p/zami-home-kovrik-123zb26-90x60-sm-hlopok-154335316/?m=30310525',
         size: "60×90 см",
         color: "белый",
         icon: "fas fa-rug",
@@ -343,11 +344,11 @@ const products = [
     {
         id: 20,
         name: "Одеяло пуховое, гусиный пух 98%",
-        price: 35600,
+        price: 50900,
         category: "Одеяла",
         description: 'Одеяло пуховое, гусиный пух 98%. Премиальное качество класса люкс, полностью гипоаллергенно благодаря глубокой очистке сырья.',
         kaspi: 'https://l.kaspi.kz/shop/GgwKdQ7EmWG7HkU?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795775025',
-        size: "150×200, 180×220, 220×230см",
+        size: "180×220см",
         color: "белый",
         icon: "fas fa-blanket",
         image: "images/odeyalo-20-1.webp",
@@ -376,13 +377,14 @@ const products = [
     },
     {
         id: 22,
-        name: "Покрывало-одеяло стёганое, цветное",
-        price: 16900,
+        name: "Одеяло-покрывало стёганое 2 в 1",
+        price: 19200,
+        priceFrom: true,
         category: "Покрывала",
-        description: 'Покрывало-одеяло стёганое, цветное. Наполнение — натуральный материал шелкопряда.',
+        description: 'Чехол из 100% хлопка. Наполнение: обработанный шелкопряд.',
         kaspi: 'https://l.kaspi.kz/shop/CEjyxfwZF3WA854?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
-        size: "150×210, 180×210см",
-        color: "розовый",
+        size: "150×200, 180×220, 220×230см",
+        color: "бежевый",
         icon: "fas fa-blanket",
         image: "images/pokryvalo-22-1.webp",
         images: [
@@ -394,13 +396,13 @@ const products = [
     },
     {
         id: 23,
-        name: "Муслиновое покрывало-одеяло",
-        price: 16900,
+        name: "Покрывало-одеяло льняное",
+        price: 35900,
         category: "Покрывала",
-        description: 'Муслиновое покрывало-одеяло из 100% сжатого хлопка. Наполнение шелкопряд.',
+        description: 'Чехол: 100% лён. Наполнение: обработанный шелкопряд.',
         kaspi: 'https://l.kaspi.kz/shop/6ngzNopwvECCsQQ?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
-        size: "230×250см",
-        color: "белый, серый",
+        size: "200×230см",
+        color: "бежевый, светло-серый",
         icon: "fas fa-blanket",
         image: "images/pokryvalo-23-1.webp",
         images: [
@@ -441,13 +443,13 @@ const products = [
     },
     {
         id: 26,
-        name: "Покрывала с кружевами в американском дизайне",
-        price: 19200,
+        name: "Покрывало-одеяло льняное с кружевом",
+        price: 35900,
         category: "Покрывала",
-        description: 'Ткань и наполнение из 100% хлопка.',
+        description: 'Чехол: 100% лён. Наполнение: обработанный шелкопряд.',
         kaspi: 'https://l.kaspi.kz/shop/ACY7q3cSxia2QrE?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
-        size: "230×250см",
-        color: "серый",
+        size: "200×230см",
+        color: "айвори",
         icon: "fas fa-blanket",
         image: "images/pokryvalo-26-1.webp",
         images: [
@@ -458,6 +460,7 @@ const products = [
         id: 27,
         name: "Простыня на резинке из распушённого 100% хлопка",
         price: 10300,
+        priceFrom: true,
         category: "Простыни",
         description: 'Простыня на резинке, распушённый 100% хлопок.',
         kaspi: 'https://l.kaspi.kz/shop/GWVaVMyqgLds8ft?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
@@ -478,10 +481,11 @@ const products = [
     {
         id: 28,
         name: "Простыня без резинки из распушённого 100% хлопка, цвет «Мята»",
-        price: 13500,
+        price: 14800,
+        priceFrom: true,
         category: "Простыни",
         description: 'Простыня из распушённого хлопка, цвет мяты. Премиальное качество класса люкс, полностью гипоаллергенна.',
-        kaspi: '',
+        kaspi: 'https://kaspi.kz/shop/p/prostynja-zami-home-komplekt-konstruktor-iz-raspushennogo-hlopka-kz0462026bzb-160x265-hlopok-163375234/?m=30310525',
         size: "160×265, 170х265, 230х280, 240х280см",
         color: "Мята",
         icon: "fas fa-blanket",
@@ -495,13 +499,14 @@ const products = [
     },
     {
         id: 29,
-        name: "Простыня, комплект-конструктор из страйп-сатина",
-        price: 12000,
+        name: "Простыня на резинке из страйп-сатина",
+        price: 10900,
+        priceFrom: true,
         category: "Простыни",
         description: 'Состав: 100% хлопок, плотность 400 нитей.',
         kaspi: 'https://l.kaspi.kz/shop/HTeTSEZuCAt3K5R?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
-        size: "180x210 см",
-        color: "желтые лепестки",
+        size: "90×205, 150×210, 160×210, 180×220, 200×220, 220×220см",
+        color: "белый",
         icon: "fas fa-blanket",
         image: "images/prostynya-29-1.webp",
         images: [
@@ -515,13 +520,14 @@ const products = [
     },
     {
         id: 30,
-        name: "Комплект-конструктор из страйп-сатина с жаккардовым рисунком",
+        name: "Простыня без резинки из страйп-сатина",
         price: 11500,
+        priceFrom: true,
         category: "Простыни",
         description: 'Состав: 100% хлопок, плотность 400 нитей.',
         kaspi: 'https://l.kaspi.kz/shop/2n89hUDj1uVyeDp?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
-        size: "150x210 см",
-        color: "розовые с зеленью",
+        size: "160×265, 170×265, 230×280, 240×280, 260×300, 300×300, 300×310см",
+        color: "белый",
         icon: "fas fa-blanket",
         image: "images/prostynya-30-1.webp",
         images: [
@@ -541,6 +547,7 @@ const products = [
         id: 31,
         name: "Наматрасники серии Organic Cleansing Bacteria",
         price: 8900,
+        priceFrom: true,
         category: "Наматрасники",
         description: 'Сочетание роскоши и практичности: белоснежный верх из 100% хлопка — мягкий и дышащий. Наполнение из элитного шелкопрядного волокна класса А.',
         kaspi: 'https://l.kaspi.kz/shop/8AoTkiaMmgUxK7Z?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795772632',
@@ -563,6 +570,7 @@ const products = [
         id: 32,
         name: "Пододеяльник двуспальный",
         price: 16900,
+        priceFrom: true,
         category: "Пододеяльник",
         description: 'Двуспальный пододеяльник из 100% хлопка, цвет белый.',
         kaspi: 'https://l.kaspi.kz/shop/CtrrhyUaUCG9H1o?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795781199',
@@ -583,6 +591,7 @@ const products = [
         id: 33,
         name: "Пододеяльник из хлопка",
         price: 18900,
+        priceFrom: true,
         category: "Пододеяльник",
         description: 'Распушённый 100% хлопок, плотность 350 нитей, цвет «Мята». Перед стиркой выверните пододеяльник наизнанку. Стирайте в стиральной машине при 30 °C на деликатном режиме со светлым бельём. Используйте мягкое средство для стирки без отбеливателя. После стирки расправьте изделие и высушите. При необходимости гладьте с изнаночной стороны.',
         kaspi: 'https://l.kaspi.kz/shop/ByqvrkYJDyNZHrd?sessionId=6aba73f8-a447-413b-a9b3-a20f88ecc1591795781199',
@@ -711,7 +720,7 @@ function displayProducts(filteredProducts = products) {
                 </div>
 
                 <div class="product-price">
-                    ${product.price.toLocaleString()} ₸
+                    ${product.priceFrom ? 'от ' : ''}${product.price.toLocaleString()} ₸
                 </div>
 
                 <div class="product-actions">
@@ -892,6 +901,7 @@ function openCart() {
                 <div class="cart-item-price">
                     <div class="price">${(item.price * item.quantity).toLocaleString()} ₸</div>
                     <div class="quantity">${item.price.toLocaleString()} ₸ × ${item.quantity} шт.</div>
+                    ${item.priceFrom ? '<div class="quantity">Цена зависит от размера</div>' : ''}
                 </div>
 
                 <button class="remove-item" onclick="removeFromCart(${item.id})">
@@ -951,12 +961,13 @@ function checkout() {
             `Размер: ${item.size}`,
             `Цвет: ${item.color}`,
             `${item.price.toLocaleString('ru-RU')} ₸ × ${item.quantity} шт. = ${(item.price * item.quantity).toLocaleString('ru-RU')} ₸`,
+            ...(item.priceFrom ? ['Цена за наименьший размер. Нужный размер: ________'] : []),
             ''
         );
     });
 
     lines.push(
-        `*ИТОГО: ${cartTotal.toLocaleString('ru-RU')} ₸*`,
+        `*ИТОГО: ${cart.some(item => item.priceFrom) ? 'от ' : ''}${cartTotal.toLocaleString('ru-RU')} ₸*`,
         '',
         '*КОНТАКТНЫЕ ДАННЫЕ:*',
         'Имя: ________',
