@@ -435,6 +435,63 @@ body {
     color: white;
 }
 
+/* DELIVERY, PAYMENT, RETURNS */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 28px;
+    align-items: start;
+}
+
+.info-card {
+    background-color: var(--white-pure);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid var(--gold-light);
+}
+
+.info-section,
+.info-card,
+.contacts-map {
+    scroll-margin-top: 110px;
+}
+
+.info-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.info-card h3 i {
+    color: var(--gold-primary);
+}
+
+.info-card p,
+.info-card ul {
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.info-card ul {
+    padding-left: 20px;
+}
+
+.info-card a,
+.contact-info p a {
+    color: var(--gold-dark);
+    font-weight: 600;
+}
+
+a[href^="tel:"],
+a[href^="mailto:"] {
+    white-space: nowrap;
+}
+
 /* CONTACTS */
 
 .map-contact-wrapper {
@@ -824,6 +881,12 @@ body {
 /* MOBILE */
 
 @media (max-width: 768px) {
+    .info-section,
+    .info-card,
+    .contacts-map {
+        scroll-margin-top: 200px;
+    }
+
     .header-top {
         flex-direction: column;
         align-items: stretch;
